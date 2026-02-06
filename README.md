@@ -1,1 +1,0 @@
-# ecuador_turismor2bcak
